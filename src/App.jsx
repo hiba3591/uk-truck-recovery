@@ -3,10 +3,10 @@ import React, { useState } from "react";
 import "./App.css";
 import Truck from "./Truck";
 import heroTruck from "./tags/public/truck.jfif";
+
 const WHATSAPP = "440000000000";
 const PHONE = "+44 0000 000000";
 const EMAIL = "info@mughalrecovery.co.uk";
-
 
 const services = [
   {
@@ -26,9 +26,26 @@ const services = [
     text: "Professional recovery for damaged and non-running vehicles.",
     image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=900",
     number: "03"
+  },
+  {
+    title: "Mechanical Repairs",
+    text: "We diagnose and repair mechanical issues to help get your vehicle back on the road.",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900",
+    number: "04"
+  },
+  {
+    title: "Vehicle Bodywork",
+    text: "Professional bodywork services, including dent repairs, panel repairs and vehicle damage restoration.",
+    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=900",
+    number: "05"
+  },
+  {
+    title: "Vehicle Repairs & Maintenance",
+    text: "We assess your car's condition and provide suitable repair and maintenance support based on its needs.",
+    image: "https://images.unsplash.com/photo-1632823471565-1ecdf5c5a2a4?w=900",
+    number: "06"
   }
 ];
-
 
 const steps = [
   ["01", "Send Your Details", "Share your vehicle details and collection and delivery postcodes."],
@@ -105,18 +122,17 @@ Delivery: ${form.to}`;
 
       </header>
 
-
       {/* HERO */}
       <section
-  className="hero"
-  id="home"
-  style={{
-    backgroundImage: `linear-gradient(90deg, rgba(5,13,25,.88), rgba(5,13,25,.25)), url(${heroTruck})`,
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-    backgroundRepeat: "no-repeat"
-  }}
->
+        className="hero"
+        id="home"
+        style={{
+          backgroundImage: `linear-gradient(90deg, rgba(5,13,25,.88), rgba(5,13,25,.25)), url(${heroTruck})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat"
+        }}
+      >
 
         <div className="hero-overlay"></div>
 
@@ -136,8 +152,8 @@ Delivery: ${form.to}`;
           </h1>
 
           <p>
-            Professional vehicle collection and transportation
-            from auction yards to your doorstep across the UK.
+            Professional vehicle collection, transportation,
+            recovery and repair services across the UK.
           </p>
 
           <div className="actions">
@@ -156,7 +172,7 @@ Delivery: ${form.to}`;
           <div className="hero-bottom">
             <span>01 / VEHICLE COLLECTION</span>
             <span>02 / SAFE TRANSPORT</span>
-            <span>03 / RELIABLE DELIVERY</span>
+            <span>03 / VEHICLE REPAIRS</span>
           </div>
 
         </div>
@@ -166,7 +182,6 @@ Delivery: ${form.to}`;
         </div>
 
       </section>
-
 
       {/* INTRO STRIP */}
       <section className="intro-strip">
@@ -184,7 +199,6 @@ Delivery: ${form.to}`;
         </div>
       </section>
 
-
       {/* SERVICES */}
       <section className="services" id="services">
 
@@ -195,8 +209,9 @@ Delivery: ${form.to}`;
           </div>
 
           <p>
-            From auction collection to safe delivery,
-            we make vehicle transportation straightforward.
+            From vehicle collection and transportation
+            to professional recovery, repairs and maintenance,
+            we provide support for your vehicle's needs.
           </p>
         </div>
 
@@ -225,14 +240,13 @@ Delivery: ${form.to}`;
 
       </section>
 
-
       {/* HOW IT WORKS */}
       <section className="process" id="process">
 
         <div className="process-heading">
           <span className="eyebrow">SIMPLE & STRAIGHTFORWARD</span>
           <h2>HOW IT <span>WORKS.</span></h2>
-          <p>Getting your vehicle delivered is easy with Mughal Recovery.</p>
+          <p>Getting your vehicle collected, transported or repaired is easy with Mughal Recovery.</p>
         </div>
 
         <div className="steps">
@@ -248,7 +262,6 @@ Delivery: ${form.to}`;
         </div>
 
       </section>
-
 
       {/* ABOUT */}
       <section className="about" id="about">
@@ -271,22 +284,25 @@ Delivery: ${form.to}`;
           </h2>
 
           <p>
-            Mughal Recovery provides vehicle collection
-            and transportation services across the UK.
-            We specialise in collecting purchased vehicles
-            from auction locations and delivering them
-            safely to their destinations.
+            Mughal Recovery provides vehicle collection,
+            transportation, recovery and repair services
+            across the UK. We specialise in collecting
+            purchased vehicles from auction locations and
+            delivering them safely to their destinations.
           </p>
 
           <p>
-            Our focus is on careful vehicle handling,
-            clear communication and dependable service
-            throughout the collection and delivery process.
+            We also provide mechanical repairs, vehicle
+            bodywork and maintenance support. Every vehicle
+            is assessed according to its condition so that
+            suitable repair solutions can be provided.
           </p>
 
           <div className="about-list">
             <div>✓ Professional vehicle collection</div>
             <div>✓ Safe and secure transportation</div>
+            <div>✓ Mechanical and bodywork repairs</div>
+            <div>✓ Vehicle maintenance support</div>
             <div>✓ Clear communication</div>
           </div>
 
@@ -297,7 +313,6 @@ Delivery: ${form.to}`;
         </div>
 
       </section>
-
 
       {/* QUOTE SECTION */}
       <section className="quote-section" id="quote">
@@ -313,8 +328,8 @@ Delivery: ${form.to}`;
           </h2>
 
           <p>
-            Tell us about your vehicle and where it needs
-            to go. Send your details and request a quote
+            Tell us about your vehicle and what service
+            you need. Share your details and request a quote
             directly through WhatsApp.
           </p>
 
@@ -329,7 +344,6 @@ Delivery: ${form.to}`;
           </div>
 
         </div>
-
 
         <form className="quote-form" onSubmit={send}>
 
@@ -364,7 +378,6 @@ Delivery: ${form.to}`;
 
       </section>
 
-
       {/* FOOTER */}
       <footer className="footer">
 
@@ -376,7 +389,7 @@ Delivery: ${form.to}`;
             </a>
             <p>
               Reliable collection. Safe delivery.
-              Your vehicle is our priority.
+              Professional vehicle care. Your vehicle is our priority.
             </p>
           </div>
 
@@ -401,7 +414,6 @@ Delivery: ${form.to}`;
         </div>
 
       </footer>
-
 
       {/* FLOATING WHATSAPP */}
       <a
