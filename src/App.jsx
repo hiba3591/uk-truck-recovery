@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import "./App.css";
 import Truck from "./Truck";
-
+import heroTruck from "./tags/public/truck.jfif";
 const WHATSAPP = "440000000000";
 const PHONE = "+44 0000 000000";
 const EMAIL = "info@mughalrecovery.co.uk";
@@ -107,7 +107,16 @@ Delivery: ${form.to}`;
 
 
       {/* HERO */}
-      <section className="hero" id="home">
+      <section
+  className="hero"
+  id="home"
+  style={{
+    backgroundImage: `linear-gradient(90deg, rgba(5,13,25,.88), rgba(5,13,25,.25)), url(${heroTruck})`,
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat"
+  }}
+>
 
         <div className="hero-overlay"></div>
 

@@ -1,6 +1,8 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 
+
+
 /* GENERAL */
 
 * {
@@ -121,10 +123,7 @@ section {
   align-items: center;
   overflow: hidden;
   padding: 80px 9%;
-
-  background:
-    url("/truck.jpg") center 55% / cover no-repeat,
-    #0b1422;
+  background-color: #0b1422;
 }
 
 .hero-overlay {
@@ -804,16 +803,18 @@ section {
   }
 
   .hero {
-  background:
-    linear-gradient(
-      90deg,
-      rgba(5,13,25,.92),
-      rgba(5,13,25,.25)
-    ),
-    url("https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=1800")
-    center / cover no-repeat;
-}
+  min-height: 730px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 80px 9%;
 
+  background-image: url("http://localhost:5173/src/tags/public/truck.jfif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
   .hero h1 {
     font-size: clamp(37px, 9vw, 55px);
   }
